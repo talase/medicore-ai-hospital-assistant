@@ -163,8 +163,7 @@ function PatientWebsite() {
   const doctorDepartments = useMemo(() => [...new Set(doctors.map((doctor) => doctor.department).filter(Boolean))], [doctors])
   const departments = useMemo(() => [...new Set([
     ...doctorDepartments,
-    ...appointments.map((item) => item.department),
-  ].filter(Boolean))], [doctorDepartments, appointments])
+  ].filter(Boolean))], [doctorDepartments])
 
   return (
     <div className="patient-page">
