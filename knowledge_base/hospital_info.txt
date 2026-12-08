@@ -1,0 +1,24 @@
+MEDICORE HOSPITAL — GENERAL INFORMATION
+
+Hospital name: MediCore Hospital
+
+Departments:
+- Cardiology: Provides consultations and care related to the heart and cardiovascular system.
+- Dermatology: Provides consultations for skin, hair, and nail concerns.
+- Pediatrics: Provides healthcare services for infants, children, and adolescents.
+
+Doctors:
+- Dr. Ahmed — Dermatology
+- Dr. Sara — Cardiology
+- Dr. Omar — Pediatrics
+- Dr. Lina — Dermatology
+
+Appointments:
+- Patients can request appointments through the MediCore website's chat assistant.
+- Patients should provide their preferred doctor or department, date, and time.
+- Appointment availability must be checked before confirming a booking.
+
+Important limitations:
+- This document contains demonstration information for a software portfolio project.
+- It does not establish real hospital opening hours, prices, addresses, insurance policies, or emergency services.
+- If information is not available in the knowledge base, the assistant should say it does not have that information rather than inventing an answer.

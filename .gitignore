@@ -1,0 +1,34 @@
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and caches
+venv/
+venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js dependencies and frontend build output
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+
+# Logs, coverage, and local databases
+*.log
+coverage/
+htmlcov/
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+mysqldump*.sql
