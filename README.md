@@ -254,18 +254,17 @@ npm run lint
 - **Database-level double-booking prevention:** appointment transactions check conflicts and a unique doctor-slot index provides a second enforcement layer.
 - **Grounded fallback behavior:** API failures, missing configuration, and unavailable context return safe responses instead of invented hospital information.
 
-## Screenshots
 
-> Add screenshots in a future documentation update using the placeholders below.
+## Screenshots
 
 ### Patient homepage
 
-![Patient homepage placeholder](docs/screenshots/patient-homepage.png)
+![Patient homepage](screenshots/homepage.png)
 
 ### AI assistant
 
-![AI assistant placeholder](docs/screenshots/ai-assistant.png)
+![AI assistant](screenshots/assistant.png)
 
 ### Staff dashboard
 
-![Staff dashboard placeholder](docs/screenshots/staff-dashboard.png)
+![Staff dashboard](screenshots/dashboard.png)
