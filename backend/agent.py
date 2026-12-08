@@ -517,11 +517,38 @@ def _format_authorized_appointments(result):
     }
 
 
+def _direct_conversation_reply(message):
+    normalized = re.sub(r"[^a-z ]", " ", message.lower())
+    normalized = re.sub(r"\s+", " ", normalized).strip()
+
+    if normalized in {"hello", "hi", "hello there", "hi there"}:
+        return {
+            "intent": "HOSPITAL_INFORMATION",
+            "booked": False,
+            "reply": "Hello! I can help with hospital information and appointment requests.",
+            "sources_found": 0,
+        }
+
+    if normalized in {"thanks", "thank you", "thank you so much"}:
+        return {
+            "intent": "HOSPITAL_INFORMATION",
+            "booked": False,
+            "reply": "You're welcome. Let me know if you need help with another hospital or appointment question.",
+            "sources_found": 0,
+        }
+
+    return None
+
+
 def process_chat(conversation_id, message):
     session = agent_sessions.setdefault(conversation_id, {"pending_action": None, "confirmation_granted": False})
 
     normalized = re.sub(r"[^a-z ]", " ", message.lower()).strip()
     pending = session.get("pending_action")
+
+    direct_reply = _direct_conversation_reply(normalized)
+    if direct_reply:
+        return direct_reply
 
     if _is_explicit_confirmation(normalized):
         if pending is None:
